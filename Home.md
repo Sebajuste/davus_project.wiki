@@ -1,1 +1,5 @@
-Welcome to the davus_project wiki!
+Bienvenue dans le wiki !
+
+Vous trouverez ici des informations sur la gestion du projet, et comment participer.
+
+Venez également rejoindre le Discord du projet : https://discord.gg/9Enufm
