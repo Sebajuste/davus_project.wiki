@@ -14,7 +14,7 @@ Il s'agit d'une plateformer 3D, avec l'objectif d'être multijoueur. Voici les p
 - La possibilité de récupérer et upgrader ses armes (pistolet / fusil) et accessoirs (grapins)
 
 ---
-A nos visiteurs qui voudraient simplement testé le jeux en cours de développent :
+A nos visiteurs qui voudraient simplement tester le jeux en cours de développent :
 
 - le jeux utilise le moteur [Godot](https://godotengine.org/download).
 
