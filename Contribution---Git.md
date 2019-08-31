@@ -1,0 +1,17 @@
+Pour installer git : https://git-scm.com/downloads
+Lancez Git Bash
+
+Avant de télécharger les sources, vous pouvez changer l'endroit où vous souhaitez mettre le projet avec la commande cd(pour change directory ) exemple cd c:/godot/ ( il faut créer le répertoire godot )
+
+Pour téléchargez les sources : `git clone https://github.com/Sebajuste/davus_project.git`
+
+Pour participer au développement, vous devez avant tout créer une branche spécifique lié à la feature que vous souhaitez implémenter
+`git checkout -b feature/nom_de_votre_fonctionnalité origin/develop`
+_Note : tous les noms doivent être sans accents, et sans espaces !_
+
+N'oubliez pas d'enregistrer régulièrement vos modifications avec `git add *` et` git commit -m "un message sur ce que vous venez de changer/sauvegarder"`
+
+Ensuite, envoyez vos modifications au serveur : `git push origin feature/nom_de_votre_fonctionnalité`
+
+
+Une fois votre fonctionnalité terminée, créez une Pull Request ici : https://github.com/Sebajuste/davus_project/pulls
