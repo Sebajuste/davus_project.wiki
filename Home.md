@@ -19,4 +19,10 @@ Une fois le moteur lancé, importez le projet !
 
 ---
 
-_DAVUS Project_ est le jeu produit pour la [GameJam #21 de GameCodeur](https://itch.io/jam/gamecodeur-gamejam-21)
+_DAVUS Project_ est le jeu produit pour la [GameJam #21 de GameCodeur](https://itch.io/jam/gamecodeur-gamejam-21) autour du thème Metroid.
+
+
+Il s'agit d'une plateformer 3D, avec l'objectif d'être multijoueur. Voici les principales fonctionnalité :
+- Un monde généré aléatoirement, de taille infini sans chargement, à explorer à plusieurs
+- Des donjons, (généré aléatoirement ou non) de taille fixe, comportant salles et couloirs et boss
+- La possibilité de récupérer et upgrader ses armes (pistolet / fusil) et accessoirs (grapins)
