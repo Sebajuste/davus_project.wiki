@@ -4,6 +4,7 @@ Vous trouverez ici des informations sur la gestion du projet, et comment partici
 
 Venez également rejoindre le Discord du projet : https://discord.gg/9Enufm
 
+---
 
 A nos visiteurs qui voudraient simplement testé le jeux en cours de développent :
 
