@@ -24,6 +24,12 @@ Ensuite, envoyez vos modifications au serveur : `git push origin feature/nom_de_
 
 Une fois votre fonctionnalité terminée, créez une Pull Request ici : https://github.com/Sebajuste/davus_project/pulls
 
+***
+**Informations sur les branches**
+
+La branche `master` est réservées aux releases _stables_.
+La branche de travail commune est `develop`. Et c'est depuis celle-ci que vous devez faire vos checkout, et vos merges.
+
 
 ***
 
