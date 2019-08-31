@@ -20,5 +20,9 @@ N'oubliez pas d'enregistrer régulièrement vos modifications avec `git add *` e
 
 Ensuite, envoyez vos modifications au serveur : `git push origin feature/nom_de_votre_fonctionnalité`
 
-
 Une fois votre fonctionnalité terminée, créez une Pull Request ici : https://github.com/Sebajuste/davus_project/pulls
+
+
+--- IMPORTANT ---
+
+Il est préférable de toujours créer de nouveaux dossiers et fichier pour rajouter une fonctionnalité, et de ne pas modifier eux existants !
