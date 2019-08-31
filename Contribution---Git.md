@@ -4,6 +4,13 @@ Lancez Git Bash
 Avant de télécharger les sources, vous pouvez changer l'endroit où vous souhaitez mettre le projet avec la commande cd(pour change directory ) exemple cd c:/godot/ ( il faut créer le répertoire godot )
 
 Pour téléchargez les sources : `git clone https://github.com/Sebajuste/davus_project.git`
+Ce qui donne :
+
+```bash
+mkdir -p c:/godot
+cd c:/godot
+git clone https://github.com/Sebajuste/davus_project.git
+```
 
 Pour participer au développement, vous devez avant tout créer une branche spécifique lié à la feature que vous souhaitez implémenter
 `git checkout -b feature/nom_de_votre_fonctionnalité origin/develop`
