@@ -17,6 +17,9 @@ Dézippez les sources pour obtenir le dossier tu projet.
 
 Une fois le moteur lancé, importez le projet !
 
+Vous rencontrez un bug ? Vous souhaitez faire une proposition d'amélioration ? N'hésitez pas à créer un ticket ! https://github.com/Sebajuste/davus_project/issues
+
+
 ---
 
 _DAVUS Project_ est le jeu produit pour la [GameJam #21 de GameCodeur](https://itch.io/jam/gamecodeur-gamejam-21) autour du thème Metroid.
