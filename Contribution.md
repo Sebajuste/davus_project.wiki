@@ -12,6 +12,15 @@ cd c:/godot
 git clone https://github.com/Sebajuste/davus_project.git
 ```
 
+--- 
+
+Que vous souhaitiez participer, ou juste consulter le développent, vous aurez besoin de récupérer la dernière version en développement.
+
+Lancez la commande `git fetch` pour récupérer la liste des dernières modifications.
+
+Puis lancez la commande `git checkout -b develop origin/develop` pour télécharger la dernière version du code.
+Une fois fait, vous pourrez mettre à jour votre code à partir de la dernière version avec `git pull`
+
 ---
 
 Pour participer au développement, vous devez avant tout créer une branche spécifique lié à la feature que vous souhaitez implémenter
