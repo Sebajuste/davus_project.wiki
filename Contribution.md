@@ -21,6 +21,8 @@ Lancez la commande `git fetch` pour récupérer la liste des dernières modifica
 Puis lancez la commande `git checkout -b develop origin/develop` pour télécharger la dernière version du code.
 Une fois fait, vous pourrez mettre à jour votre code à partir de la dernière version avec `git pull`
 
+Vous trouverez la listes des tâches en attentes de dévelopment ici : https://github.com/Sebajuste/davus_project/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee
+
 ---
 
 Pour participer au développement, vous devez avant tout créer une branche spécifique lié à la feature que vous souhaitez implémenter
