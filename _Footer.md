@@ -9,7 +9,7 @@
 - NayGames
 - Sebajuste
 
-# Programmeur moteur
+## Programmeur moteur
 
 - Nono02P
 - Sebajuste
@@ -17,3 +17,7 @@
 ## Artiste 3D
 
 - Padawan
+
+## Musique
+
+HydroGene
