@@ -18,7 +18,7 @@
 
 - Padawan
 
-## Artiste 3D
+## Artiste 2D
 
 - Vesgames
 
