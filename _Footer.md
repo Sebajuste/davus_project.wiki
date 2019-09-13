@@ -18,6 +18,14 @@
 
 - Padawan
 
+## Artiste 3D
+
+- Vesgames
+
 ## Musique
 
 - HydroGene
+
+## Sound Designer
+
+- BladeRED
