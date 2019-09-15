@@ -32,4 +32,4 @@
 
 ## Testeurs & Debug
 
-- HornedReaper
+- P. PIGNOL
