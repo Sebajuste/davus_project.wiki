@@ -29,3 +29,7 @@
 ## Sound Designer
 
 - BladeRED
+
+## Testeurs & Debug
+
+- HornedReaper
