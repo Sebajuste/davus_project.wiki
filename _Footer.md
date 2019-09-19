@@ -29,6 +29,7 @@
 ## Sound Designer
 
 - BladeRED
+- Anaïs_Ld
 
 ## Testeurs & Debug
 
