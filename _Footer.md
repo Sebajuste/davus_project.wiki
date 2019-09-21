@@ -9,6 +9,10 @@
 - NayGames
 - Sebajuste
 
+## Programmeur IA
+
+- Z0hung44r
+
 ## Programmeur moteur
 
 - Nono02P
