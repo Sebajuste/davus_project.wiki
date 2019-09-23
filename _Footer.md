@@ -13,10 +13,9 @@
 
 - Z0hung44r
 
-## Programmeur moteur
+## Programmeur Donjon & Génération procédurale
 
 - Nono02P
-- Sebajuste
 
 ## Artiste 3D
 
