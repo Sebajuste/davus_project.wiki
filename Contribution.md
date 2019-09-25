@@ -14,6 +14,8 @@ git clone https://github.com/Sebajuste/davus_project.git
 
 --- 
 
+## Récupérer la version de développement
+
 Que vous souhaitiez participer, ou juste consulter le développent, vous aurez besoin de récupérer la dernière version en développement.
 
 Lancez la commande `git fetch` pour récupérer la liste des dernières modifications.
@@ -24,6 +26,8 @@ Une fois fait, vous pourrez mettre à jour votre code à partir de la dernière 
 Vous trouverez la listes des tâches en attentes de dévelopment ici : https://github.com/Sebajuste/davus_project/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee
 
 ---
+
+## Développer une fonctionnalité
 
 Pour participer au développement, vous devez avant tout créer une branche spécifique lié à la feature que vous souhaitez implémenter
 `git checkout -b feature/nom_de_votre_fonctionnalité origin/develop`
