@@ -23,7 +23,7 @@
 
 ## Artiste 2D
 
-- Vesgames
+- Sebajuste
 
 ## Musique
 
