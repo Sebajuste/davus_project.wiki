@@ -57,7 +57,7 @@ Pour le récupérer :
 * assurez vous d'avoir bien commité tout vos changements ! (pour revenir en arrière au cas où)
 * restaurez tous les autres fichiers `git reset --hard` Ceci effacera toutes les modification non commitées ! (mais permet de réinitialiser les fichiers modifiés autmatiquement par godot à l'ouverture du projet )
 * récupérer la liste des modifications avec `git fetch`
-* _merger_ la source que vous souhaitez avec votre branche locale exemple: `git merge origin develop`
+* _merger_ la source que vous souhaitez avec votre branche locale exemple: `git merge origin/develop`
 
 
 Le merge n'écrasera que les fichiers modifiés par d'autres personnes, que vous n'avez pas vous même modifiés.
