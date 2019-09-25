@@ -35,6 +35,18 @@ Ensuite, envoyez vos modifications au serveur : `git push origin feature/nom_de_
 
 Une fois votre fonctionnalité terminée, créez une Pull Request ici : https://github.com/Sebajuste/davus_project/pulls
 
+---
+
+## Récupérer le travail des autres
+
+Il arrive que durant votre développement, vous ayez besoin du travail accompli par quelqu'un d'autre entre temps.
+
+Pour le récupérer :
+* assurez vous d'avoir bien commité tout vos changements ! (pour revenir en arrière au cas où)
+* récupérer la liste des modifications avec `git fetch`
+* _merger_ la source que vous souhaitez avec votre branche locale exemple: `git merge origin develop`
+
+
 ***
 **Informations sur les branches**
 
