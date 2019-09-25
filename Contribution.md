@@ -40,14 +40,12 @@ Ensuite, envoyez vos modifications au serveur : `git push origin feature/nom_de_
 Une fois votre fonctionnalité terminée, créez une Pull Request ici : https://github.com/Sebajuste/davus_project/pulls
 
 
-***
+---
 **Informations sur les branches**
 
 La branche `master` est réservées aux releases _stables_.
 La branche de travail commune est `develop`. Et c'est depuis celle-ci que vous devez faire vos checkout, et vos merges.
 
-
-***
 
 ---
 
@@ -61,6 +59,9 @@ Pour le récupérer :
 * récupérer la liste des modifications avec `git fetch`
 * _merger_ la source que vous souhaitez avec votre branche locale exemple: `git merge origin develop`
 
+
+Le merge n'écrasera que les fichiers modifiés par d'autres personnes, que vous n'avez pas vous même modifiés.
+En cas de conflit (deux fichiers modifiés par deux personnes différentes), il vous faudra les corriger à la main.
 
 
 **--- IMPORTANT ---**
